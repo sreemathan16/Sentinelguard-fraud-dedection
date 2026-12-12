@@ -1,5 +1,7 @@
 """Train, compare and save fraud-detection models + explainability artefacts."""
-import json, time
+import json, os, time
+for _d in ("data", "models", "reports"):
+    os.makedirs(_d, exist_ok=True)
 import joblib
 import numpy as np
 import pandas as pd
